@@ -56,7 +56,7 @@
 | 琉球の風 実行委員会 | **琉球の風 ～沖縄祭り in 高崎～** | https://ryukyunokaze.jp/ | M（動的表示） | 2026年は第3回・10/17。チケット https://ryukyunokaze.jp/pages/ticket.html 、時間 https://ryukyunokaze.jp/pages/schedule.html 。10/9発表の当日Sエリアランクアップと前売Sエリア完売を区別。非表示の終了メッセージを開催状況と誤認しない |
 | 高崎市青年商業者研究会（TSK） | **TSKフェス with ゴム動力自動車コンテスト** | https://tsk1958.net/gomucar/ ／ https://www.instagram.com/tsk_fes_pr/ | A＋M（IG） | 2026年10/25・もてなし広場。公式投稿 https://www.instagram.com/p/DeS7ll0o3mg/ で10:00〜16:00、入場無料・雨天決行を確認。体験ごとの料金・予約条件は別に確認 |
 | 高崎おとまちプロジェクト内 拝啓ボウイ様実行委員会 | **拝啓ボウイ様** | https://takasaki-otomachi.com/haikeiboowysama/ | A | 2026-10-26再確認：10/31 12:30〜19:00・11/1 10:00〜19:00、もてなし広場、観覧無料、雨天決行・荒天中止。土曜13:00の旧表記は使わない。雨天は内容変更の場合あり。BOØWY本人の出演と誤認させない |
-| Takasaki Christmas Marche実行委員会 | **高崎クリスマスマルシェ** | https://www.instagram.com/takasaki.x.marche/ | M（IG） | 2026-11-23再確認：2026年12/12は10:00〜19:00、12/13は10:00〜18:30、もてなし広場、入場無料。新しい11/19公式投稿 https://www.instagram.com/p/Df8N0-vEz4o/ と最新プロフィールで両日10時開始が一致。旧ポスターの11時開始より新しい年指定告知を優先。天候変更は最新の主催者案内を確認 |
+| Takasaki Christmas Marche実行委員会 | **高崎クリスマスマルシェ** | https://www.instagram.com/takasaki.x.marche/ | M（IG） | 2026-12-03再確認：2026年12/12は11:00〜19:00、12/13は11:00〜18:30、もてなし広場、入場無料。12/1会場MAP公式投稿 https://www.instagram.com/p/DgafPBSk5Zp/ と最新プロフィールが両日11時開始で一致。11/19投稿の10時表記より新しい当該年の告知を優先。変更理由・雨天条件は断定せず、最新の主催者案内を確認 |
 | 群馬蚤の市 主催者 | **群馬蚤の市** | https://www.instagram.com/gunma_nominoichi/ | M（IG） | 2026-10-26発見・公式本文確認。第1回は2026年12/19（土）9:00〜15:00、もてなし広場、入場無料、雨天開催・荒天中止。最新告知 https://www.instagram.com/p/De3fhtqo3ug/ 、初回告知 https://www.instagram.com/p/Dc-ys4nI-rL/ 。古道具・アンティーク等の市。出店募集の条件と一般入場の条件を混同しない |
 | キングオブパスタ実行委員会 | **キングオブパスタ** | https://www.kingofpasta.jp/ | A | 開催概要 https://www.kingofpasta.jp/aboutus 、チケット https://www.kingofpasta.jp/ticket 、Q&A https://www.kingofpasta.jp/qanda 、新着 https://www.kingofpasta.jp/newslist 。2026-10-26再確認：11/15、前売10/16〜11/14。JTBコンビニ・楽天チケットMINI・JRE MALLチケットの案内あり。JTB窓口のネット申込不可を全購入方法へ一般化しない。入場無料、パスタはチケット制。当日全日券は10:30〜。販売窓口の残券は別途確認 |
 | たかさき雷舞フェスティバル実行委員会（高崎市観光課） | **たかさき雷舞フェスティバル** | https://takasaki-live.com/ | A＋M（IG） | 2026年は第23回・10/11。もてなし広場10:00〜17:00、駅前通り10:30〜15:00。公式トップ画像に雨天決行。中止・変更は公式サイト・Facebookで案内 |
@@ -126,7 +126,7 @@
 ## 2026-11-23の追加確認先
 
 - 高崎人情市：年度事業計画PDFを実ブラウザで再確認。2027/1/24は第277回・10〜15時・もてなし広場、2/28は休み。曜日から日付を生成しない。11月の個別告知では13:30のGIGを確認、ビンゴ参加費や出店料を一般入場料へ転用しない。
-- 高崎クリスマスマルシェ：11/19公式投稿 https://www.instagram.com/p/Df8N0-vEz4o/ が両日10時開始と明記。群馬蚤の市は最新の出店者紹介 https://www.instagram.com/p/DgEBCrsI4tq/ でも2026/12/19・9〜15時・入場無料・雨天開催／荒天中止を確認。
+- 高崎クリスマスマルシェ：11/23確認時は11/19投稿に両日10時開始とあったが、12/3再確認では12/1会場MAP公式投稿 https://www.instagram.com/p/DgafPBSk5Zp/ と最新プロフィールが両日11時開始。現在の案内には後者を採用する。群馬蚤の市は出店者紹介 https://www.instagram.com/p/DgEBCrsI4tq/ でも2026/12/19・9〜15時・入場無料・雨天開催／荒天中止を11/23に確認。
 - 榛名まちなか音楽祭：https://www.city.takasaki.gunma.jp/page/1800.html 。2026/12/5・榛名福祉会館、9:20〜14:30・入場無料。前庭の販売や飲食代は別。
 - 生涯学習フェスティバル：https://www.city.takasaki.gunma.jp/page/4806.html 。2026/12/12・ソシアス、10〜13時。個別企画と料金は公式確認。
 - 高崎寄席in箕郷：https://www.city.takasaki.gunma.jp/page/93770.html 、シネマ＆トークin新町：https://www.city.takasaki.gunma.jp/page/97085.html 。いずれも2026/12/20・14時開演、13:30開場・1,000円。会場を混同しない。

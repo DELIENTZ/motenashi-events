@@ -2,7 +2,7 @@
   "site": {
     "name": "高崎イベントナビ",
     "tagline": "高崎市のイベント・公演・展示・地域の催し",
-    "updated": "2026-11-23"
+    "updated": "2026-12-03"
   },
   "events": [
     {
@@ -527,15 +527,15 @@
       "title": "高崎クリスマスマルシェ 2026",
       "start": "2026-12-12",
       "end": "2026-12-13",
-      "time": "12/12 10:00〜19:00／12/13 10:00〜18:30",
+      "time": "12/12 11:00〜19:00／12/13 11:00〜18:30",
       "venue": "もてなし広場",
       "category": "マルシェ・市",
-      "summary": "もてなし広場で2日間開催するクリスマスマルシェ。フード、雑貨、ハンドメイドの出店や音楽などを予定しています。主催者の新しい2026年告知で両日10時開始を確認しました。入場無料、買い物・飲食等は別途。出店内容や天候による変更は公式Instagramでご確認ください。",
+      "summary": "もてなし広場で2日間開催するクリスマスマルシェ。フード、雑貨、ハンドメイドの出店や音楽などを予定しています。主催者の最新の会場MAP告知とプロフィールでは両日11時開始です。入場無料、買い物・飲食等は別途。出店内容や天候による変更は公式Instagramでご確認ください。",
       "image": "",
       "fee": "入場無料（買い物・飲食等は別途）",
       "official_url": "https://www.instagram.com/takasaki.x.marche/",
-      "source": "Takasaki Christmas Marche実行委員会 11月19日公式投稿・最新プロフィール",
-      "source_url": "https://www.instagram.com/p/Df8N0-vEz4o/",
+      "source": "Takasaki Christmas Marche実行委員会 12月1日会場MAP公式投稿・最新プロフィール",
+      "source_url": "https://www.instagram.com/p/DgafPBSk5Zp/",
       "tags": [
         "クリスマス",
         "マルシェ",
@@ -546,7 +546,7 @@
         "もてなし広場"
       ],
       "fee_type": "free",
-      "checked": "2026-11-23"
+      "checked": "2026-12-03"
     },
     {
       "id": "gunma-nominoichi-2026-12",
