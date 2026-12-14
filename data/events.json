@@ -2,7 +2,7 @@
   "site": {
     "name": "高崎イベントナビ",
     "tagline": "高崎市のイベント・公演・展示・地域の催し",
-    "updated": "2026-12-03"
+    "updated": "2026-12-15"
   },
   "events": [
     {
@@ -584,12 +584,12 @@
       "time": "10:00〜15:00",
       "venue": "もてなし広場",
       "category": "マルシェ・市",
-      "summary": "主催者の2026〜2027年度事業計画では、第276回は12月27日、もてなし広場で10:00〜15:00の開催予定です。出店内容・料金・雨天対応などは主催者の最新案内をご確認ください。",
+      "summary": "主催者の12/12付公式告知で12/27の開催を確認。年度事業計画では、もてなし広場で10:00〜15:00の予定です。出店内容・料金・雨天対応などは主催者の最新案内をご確認ください。",
       "image": "",
       "fee": "",
       "official_url": "https://ninjou.gunmablog.net/",
-      "source": "高崎やる気堂 公式2026〜2027年度事業計画",
-      "source_url": "http://www.itfnet.co.jp/yarukido/pdf_etc/2026schedule.pdf",
+      "source": "高崎やる気堂 12/12付公式告知／2026〜2027年度事業計画（時刻・会場）",
+      "source_url": "https://www.instagram.com/p/Dg1_vT4JUN6/",
       "tags": [
         "市",
         "ファミリー",
@@ -599,7 +599,8 @@
       "venues": [
         "もてなし広場"
       ],
-      "fee_type": "unknown"
+      "fee_type": "unknown",
+      "checked": "2026-12-15"
     },
     {
       "id": "takasaki-art-human-figure-2026",
@@ -1201,27 +1202,26 @@
       "title": "サンリオキャラクターフェス in Gメッセ群馬",
       "start": "2026-12-29",
       "end": "2027-01-07",
-      "time": "10:00〜19:00（会場予定表。日別の変更は公式確認）",
+      "time": "10:00〜19:00（最終入場18:00）",
       "venue": "Gメッセ群馬 展示ホールC",
       "venues": [
         "Gメッセ群馬"
       ],
       "category": "体験・展示",
-      "summary": "サンリオキャラクターをテーマにした家族向けイベント。2026/12/29〜2027/1/7の開催予定です。群馬会場の券価・購入方法・無料対象年齢や日別の営業時間は公式でご確認ください。登場キャラクターや体験内容は会場によって異なります。",
-      "fee": "有料。群馬会場の券価・無料対象年齢・別料金の体験内容は公式案内をご確認ください。",
+      "summary": "キャラクターのフォトスポットや体験を楽しめる群馬会場の催し。ミュージカルは1/1〜3のみで、入場券とは別にチケットが必要です。グリーティングも別料金。前売はイープラス・クラウドパスで扱い、Gメッセ窓口での前売販売はありません。混雑時の入替や荒天等による変更は公式確認。",
+      "fee": "入場券：18歳以上は前売2,600円／当日2,800円、12〜17歳は2,100円／2,300円、3〜11歳は1,600円／1,800円。2歳以下無料。一部体験は別料金。ミュージカルは入場券とのセット購入で追加2,000円、単券・当日2,200円（前売完売時は当日券なし）。グリーティングは1人1,500円、付き添い保護者も有料。",
       "fee_type": "paid",
-      "official_url": "https://sanrio-character-fes.com/",
-      "source": "サンリオキャラクターフェス公式開催スケジュール／Gメッセ群馬公式イベント一覧",
-      "source_url": "https://www.g-messe-gunma.jp/visitor-event.html",
+      "official_url": "https://nenshi-sanevent-gmesse.studio.site/",
+      "source": "サンリオキャラクターフェス 群馬会場専用公式案内",
+      "source_url": "https://nenshi-sanevent-gmesse.studio.site/",
       "tags": [
         "ファミリー",
         "キャラクター",
         "年末年始",
-        "有料",
-        "券価未確認"
+        "有料"
       ],
       "status": "published",
-      "checked": "2026-11-02"
+      "checked": "2026-12-15"
     },
     {
       "id": "takasaki-ramen-festival-2027",
@@ -1417,18 +1417,18 @@
       "title": "高崎だるま市2027",
       "start": "2027-01-01",
       "end": "2027-01-02",
-      "time": "開催時刻は今後の公式案内をご確認ください",
+      "time": "10:00〜16:00（両日）",
       "venue": "高崎駅西口駅前通り",
       "venues": [
         "高崎駅西口駅前通り"
       ],
       "category": "祭り",
-      "summary": "高崎だるまの販売や開運たかさき食堂などを予定する新年の催し。2027年は1/1・2の2日間、高崎駅西口駅前通りで開催予定です。もてなし広場とは会場が異なります。開催時刻・料金・天候による変更は最新の公式案内をご確認ください。",
+      "summary": "高崎だるまの販売や開運たかさき食堂などを楽しめる新年の催し。1/1・2の両日10:00〜16:00、高崎駅西口駅前通りで開催します。もてなし広場とは別会場です。9:00〜17:00の交通規制時間と開催時刻を区別し、料金や天候による変更は公式でご確認ください。",
       "fee": "入場条件や買い物・飲食の料金は公式案内をご確認ください。",
       "fee_type": "unknown",
       "official_url": "https://takasaki-darumaichi.com/",
-      "source": "高崎だるま市実行委員会 2026年11月1日開催発表",
-      "source_url": "https://takasaki-darumaichi.com/news/185/",
+      "source": "高崎だるま市実行委員会／高崎市2026年12月広報（開催時刻）",
+      "source_url": "https://www.city.takasaki.gunma.jp/uploaded/attachment/45403.pdf",
       "tags": [
         "だるま",
         "正月",
@@ -1436,7 +1436,7 @@
         "グルメ"
       ],
       "status": "published",
-      "checked": "2026-11-10"
+      "checked": "2026-12-15"
     },
     {
       "id": "takasaki-traditional-performing-arts-20261129",
@@ -1475,7 +1475,7 @@
         "群馬音楽センター"
       ],
       "category": "映画・上映会",
-      "summary": "小栗上野介忠順を描く大河ドラマの初回上映と出演者トークを予定する催し。事前申込が必要で、応募多数は抽選。Web申込は12/4 23:59締切、往復はがきは同日必着です。当選を保証するものではありません。申込条件・出演者・変更情報は主催者案内をご確認ください。",
+      "summary": "小栗上野介忠順を描く大河ドラマの初回上映と出演者トークを予定する催し。事前応募は12/4で締切済みです。入場整理券の条件・出演者・変更情報は主催者案内をご確認ください。現在も新規応募できるという案内ではありません。",
       "fee": "料金・入場整理券の条件は公式案内をご確認ください。",
       "fee_type": "unknown",
       "official_url": "https://www.city.takasaki.gunma.jp/site/sightseeing/98852.html",
@@ -1488,7 +1488,7 @@
         "抽選"
       ],
       "status": "published",
-      "checked": "2026-11-10"
+      "checked": "2026-12-15"
     },
     {
       "id": "ninjyoichi-2027-01",
@@ -1579,7 +1579,7 @@
         "箕郷文化会館"
       ],
       "category": "伝統芸能",
-      "summary": "立川志の彦、江戸家猫八、立川志の太郎、立川志の麿が出演する寄席。未就学児入場不可。電話予約は箕郷文化会館のみ12/11まで。残席・公演変更は公式でご確認ください。",
+      "summary": "立川志の彦、江戸家猫八らが出演する寄席。12/15確認時点で完売、当日券の販売もありません。開催中止ではなく販売終了の案内です。未就学児入場不可。公演の変更は公式でご確認ください。",
       "fee": "全席指定1,000円。",
       "fee_type": "paid",
       "official_url": "https://www.city.takasaki.gunma.jp/page/93770.html",
@@ -1592,7 +1592,7 @@
       "source_url": "https://www.city.takasaki.gunma.jp/page/93770.html",
       "image": "",
       "status": "published",
-      "checked": "2026-11-23"
+      "checked": "2026-12-15"
     },
     {
       "id": "shinmachi-cinema-talk-20261220",
@@ -1605,7 +1605,7 @@
         "新町文化ホール"
       ],
       "category": "映画・上映会",
-      "summary": "映画『ラプソディ・ラプソディ』の上映と、監督・利重剛のトーク。未就学児入場不可。電話予約は新町文化ホールのみ12/11まで。チケットの残数や変更は公式でご確認ください。",
+      "summary": "映画『ラプソディ・ラプソディ』の上映と、監督・利重剛のトーク。未就学児入場不可。電話予約の受付は12/11で終了しています。完売を示すものではないため、その他の購入方法・残数・変更は公式でご確認ください。",
       "fee": "全席指定1,000円。",
       "fee_type": "paid",
       "official_url": "https://www.city.takasaki.gunma.jp/page/97085.html",
@@ -1619,7 +1619,7 @@
       "source_url": "https://www.city.takasaki.gunma.jp/page/97085.html",
       "image": "",
       "status": "published",
-      "checked": "2026-11-23"
+      "checked": "2026-12-15"
     },
     {
       "id": "haruna-local-artist-20270124",
@@ -1632,7 +1632,7 @@
         "榛名文化会館"
       ],
       "category": "音楽・舞台",
-      "summary": "篠原郁哉のヴァイオリンと種井悠太のピアノによる公演。無料ですが事前申込とチケットが必要です。申込は12/9まで、1回2名まで、定員超過は抽選。未就学児入場不可。当選は保証しません。",
+      "summary": "篠原郁哉のヴァイオリンと種井悠太のピアノによる公演。事前申込は12/9で終了しています。無料でも入場にはチケットが必要です。未就学児入場不可。入場条件・変更は公式でご確認ください。",
       "fee": "入場無料（要申込・チケット必須）。",
       "fee_type": "free",
       "official_url": "https://www.city.takasaki.gunma.jp/page/73291.html",
@@ -1646,7 +1646,7 @@
       "source_url": "https://www.city.takasaki.gunma.jp/page/73291.html",
       "image": "",
       "status": "published",
-      "checked": "2026-11-23"
+      "checked": "2026-12-15"
     },
     {
       "id": "haruna-easy-classical-20270213",
@@ -2040,6 +2040,365 @@
       "image": "",
       "status": "published",
       "checked": "2026-11-23"
+    },
+    {
+      "id": "gunma-foodtruck-festival-20270116",
+      "title": "GUNMA FOODTRUCK FESTIVAL",
+      "start": "2027-01-16",
+      "end": "2027-01-17",
+      "time": "10:00〜16:00（両日）",
+      "venue": "もてなし広場（高崎市高松町）",
+      "venues": [
+        "もてなし広場"
+      ],
+      "category": "グルメ",
+      "summary": "PATONKO STREET MARKETが案内するフードトラックの催し。主催者の最新プロフィールで2027/1/16・17、もてなし広場での開催を確認しました。出店内容、入場条件、天候による変更は主催者の続報をご確認ください。",
+      "fee": "入場料金は公式案内で未確認。飲食等の価格も主催者・各店舗の案内をご確認ください。",
+      "fee_type": "unknown",
+      "official_url": "https://www.instagram.com/patonkostreetmarket/",
+      "source": "PATONKO STREET MARKET 公式Instagram・次回開催案内",
+      "source_url": "https://www.instagram.com/patonkostreetmarket/",
+      "tags": [
+        "キッチンカー",
+        "グルメ",
+        "ファミリー"
+      ],
+      "image": "",
+      "status": "published",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "takasaki-christmas-market-2026",
+      "title": "TAKASAKI Christmas Market2026",
+      "start": "2026-12-12",
+      "end": "2026-12-20",
+      "dates": [
+        "2026-12-12",
+        "2026-12-13",
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "time": "11:00〜18:00（マルクトは16:00まで）",
+      "venue": "ねむの木児童公園（高崎市あら町）",
+      "venues": [
+        "ねむの木児童公園"
+      ],
+      "category": "マルシェ・市",
+      "summary": "飲食や雑貨、音楽を楽しむクリスマスの市。開催日は12/12・13・19・20の4日間のみです。ミニSLは11:00〜13:00と14:00〜18:00に運行。もてなし広場のクリスマスマルシェとは別の催し・会場です。変更は観光協会の最新案内をご確認ください。",
+      "fee": "入場料は公式案内で未確認。飲食・物販は別途、ミニSLは1回2周100円。",
+      "fee_type": "unknown",
+      "official_url": "https://www.takasaki-kankoukyoukai.or.jp/?p=12914",
+      "source": "高崎観光協会 当該年の公式開催案内",
+      "source_url": "https://www.takasaki-kankoukyoukai.or.jp/?p=12914",
+      "tags": [
+        "クリスマス",
+        "まちなか",
+        "ファミリー",
+        "開催日限定"
+      ],
+      "image": "",
+      "status": "published",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "harunako-winter-fes-20261219",
+      "title": "榛名湖花火＆イルミウィンターフェス2026",
+      "start": "2026-12-19",
+      "end": "2026-12-26",
+      "time": "17:00〜21:00（花火は12/19・20・25・26の20:00から約10分）",
+      "venue": "榛名湖南側商店街周辺（高崎市榛名湖町）",
+      "venues": [
+        "榛名湖"
+      ],
+      "category": "季節・ライトアップ",
+      "summary": "榛名湖畔を彩る冬のイルミネーション。花火は12/19・20・25・26のみで、毎日の打ち上げではありません。荒天等で花火の変更・中止があります。花火実施日は周辺に交通規制があり、冬用タイヤ等の装備を公式が呼びかけています。",
+      "fee": "基本の観覧料は公式案内で未確認。飲食や個別企画の条件は別途確認。",
+      "fee_type": "unknown",
+      "official_url": "https://harunavi.jp/ilumi/",
+      "source": "榛名観光協会 2026年公式開催案内",
+      "source_url": "https://harunavi.jp/ilumi/",
+      "tags": [
+        "榛名",
+        "イルミネーション",
+        "花火",
+        "夜イベント"
+      ],
+      "image": "",
+      "status": "published",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "shinmachi-illumination-2026",
+      "title": "新町イルミネーション",
+      "start": "2026-12-01",
+      "end": "2027-01-31",
+      "time": "16:30〜22:00",
+      "venue": "JR新町駅ロータリー・新町駅前通り",
+      "venues": [
+        "新町駅周辺"
+      ],
+      "category": "季節・ライトアップ",
+      "summary": "新町駅前の街路樹やロータリーを光で飾る冬の催し。市の2026年12月広報で翌年1/31までの会期を確認しました。歳末の抽選会は別日程で、イルミネーション全期間の実施ではありません。変更・休止情報は主催者にご確認ください。",
+      "fee": "観覧料は公式資料で未確認。買い物等は別途。",
+      "fee_type": "unknown",
+      "official_url": "https://www.city.takasaki.gunma.jp/uploaded/attachment/45377.pdf",
+      "source": "広報高崎2026年12月号 6・7ページ",
+      "source_url": "https://www.city.takasaki.gunma.jp/uploaded/attachment/45377.pdf",
+      "tags": [
+        "新町",
+        "イルミネーション",
+        "夜イベント"
+      ],
+      "image": "",
+      "status": "published",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "yoshii-ushibuse-first-sunrise-20270101",
+      "title": "牛伏山展望台で初日の出",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "初日の出予想6:55頃（開放時間は市の最新案内をご確認ください）",
+      "venue": "牛伏山展望台・牛伏山自然公園内（高崎市吉井町多比良4457-1）",
+      "venues": [
+        "吉井・牛伏山展望台"
+      ],
+      "category": "季節・体験",
+      "summary": "元日の初日の出に合わせて牛伏山展望台を開放。悪天候は中止です。第2駐車場から山頂までは徒歩約30分で、8時頃まで車両規制があります。飲食店の出店はなく、アルコール持ち込みは禁止。足元や防寒に留意し、最新案内をご確認ください。",
+      "fee": "料金は公式案内で未確認。",
+      "fee_type": "unknown",
+      "official_url": "https://www.city.takasaki.gunma.jp/page/53303.html",
+      "source": "高崎市吉井支所 令和9年初日の出公式案内",
+      "source_url": "https://www.city.takasaki.gunma.jp/page/53303.html",
+      "tags": [
+        "吉井",
+        "初日の出",
+        "正月",
+        "悪天候中止"
+      ],
+      "image": "",
+      "status": "published",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "theatre-gantan-concert-20270101",
+      "title": "第37回高崎元旦コンサート",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "time": "13:30開演（12:30開場）",
+      "venue": "高崎芸術劇場 大劇場",
+      "venues": [
+        "高崎芸術劇場"
+      ],
+      "category": "音楽・舞台",
+      "summary": "元日に高崎芸術劇場で開かれるコンサート。公式は12/15 10:00から若干数の追加販売を案内しています。予定数に達し次第終了で、残席を保証しません。未就学児入場不可。1/7のニューイヤー・コンサートとは別公演です。",
+      "fee": "全席指定S席5,000円、A席4,000円、B席3,000円。B席U-25は1,500円（年齢証明が必要）。",
+      "fee_type": "paid",
+      "official_url": "https://www.takasaki-foundation.or.jp/theatre/concert_detail.php?key=2139",
+      "source": "高崎芸術劇場 公式公演詳細／12/12付追加販売案内",
+      "source_url": "https://www.takasaki-foundation.or.jp/theatre/information_detail.php?id=993",
+      "tags": [
+        "クラシック",
+        "正月",
+        "未就学児不可"
+      ],
+      "image": "",
+      "status": "published",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "tower-kissho-hyakkei-20270116",
+      "title": "吉祥百景―祝いのこころ、日本のかたち",
+      "start": "2027-01-16",
+      "end": "2027-03-22",
+      "excluded_dates": [
+        "2027-01-18",
+        "2027-01-25",
+        "2027-02-01",
+        "2027-02-08",
+        "2027-02-12",
+        "2027-02-15",
+        "2027-02-22",
+        "2027-02-24",
+        "2027-03-01",
+        "2027-03-08",
+        "2027-03-15"
+      ],
+      "time": "10:00〜18:00（金曜20:00まで、入館は閉館30分前まで）",
+      "venue": "高崎市タワー美術館（高崎市栄町3-23）",
+      "venues": [
+        "高崎市タワー美術館"
+      ],
+      "category": "展示・美術",
+      "summary": "幸福や長寿への願いを込めた吉祥画を、館の収蔵品を中心に紹介する展覧会。公式の休館日をカレンダーから除いています。関連する体験・演奏会は開催日時や申込条件が異なります。",
+      "fee": "一般300円、大学・高校生200円。65歳以上・中学生以下などは証明提示で無料。団体等の割引は公式確認。関連体験は別料金の場合あり。",
+      "fee_type": "paid",
+      "official_url": "https://www.city.takasaki.gunma.jp/site/tower/101581.html",
+      "source": "高崎市タワー美術館 当該会期の公式案内",
+      "source_url": "https://www.city.takasaki.gunma.jp/site/tower/101581.html",
+      "tags": [
+        "日本画",
+        "展覧会",
+        "休館日あり"
+      ],
+      "image": "",
+      "status": "published",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "theatre-ozone-trinfinity-20270213",
+      "title": "小曽根真トリオ TRiNFiNiTY",
+      "start": "2027-02-13",
+      "end": "2027-02-13",
+      "time": "16:00開演（15:30開場）",
+      "venue": "高崎芸術劇場 スタジオシアター",
+      "venues": [
+        "高崎芸術劇場"
+      ],
+      "category": "音楽・舞台",
+      "summary": "小曽根真のトリオによるジャズ公演。12/15確認時の公式表示は「残席少」です。残席・販売状況は変わるため購入前に確認してください。未就学児入場不可。",
+      "fee": "全席指定7,000円、U-25は2,500円（年齢証明が必要）。",
+      "fee_type": "paid",
+      "official_url": "https://www.takasaki-foundation.or.jp/theatre/concert_detail.php?key=2429",
+      "source": "高崎芸術劇場 公式公演詳細",
+      "source_url": "https://www.takasaki-foundation.or.jp/theatre/concert_detail.php?key=2429",
+      "tags": [
+        "ジャズ",
+        "未就学児不可"
+      ],
+      "image": "",
+      "status": "published",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "gmesse-oz-academy-20270214",
+      "title": "OZアカデミー高崎大会 Premium Black Valentine",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "time": "12:30試合開始（11:45開場）",
+      "venue": "Gメッセ群馬 メインホール",
+      "venues": [
+        "Gメッセ群馬"
+      ],
+      "category": "スポーツ",
+      "summary": "OZアカデミー女子プロレスの高崎大会。観戦チケットの販売案内は主催者サイトで確認してください。会員向け先行予約は終了しており、一般販売と区別します。対戦カードや変更情報は大会公式の最新案内を確認。",
+      "fee": "前売：最前列15,000円、特別リングサイド9,000円、リングサイド6,000円。当日は各1,000円増。小中高校生は当日券のみ2,000円（身分証が必要）。",
+      "fee_type": "paid",
+      "official_url": "https://oz-academy.com/archives/40448",
+      "source": "OZアカデミー 2027年高崎大会公式案内／主催者タッキー",
+      "source_url": "https://www.tackey2024.info/",
+      "tags": [
+        "プロレス",
+        "観戦有料"
+      ],
+      "image": "",
+      "status": "published",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "takasaki-culture-festival-exhibition-20270204",
+      "title": "高崎市民文化フェスティバル 展示部門",
+      "start": "2027-02-04",
+      "end": "2027-02-09",
+      "time": "10:00〜16:00（2/4・7のみ11:00から）",
+      "venue": "高崎シティギャラリー（高崎市高松町35-1）",
+      "venues": [
+        "高崎シティギャラリー"
+      ],
+      "category": "展示・美術",
+      "summary": "市内の文化団体が華道・書道・盆栽などの作品を紹介。前期2/4〜6、後期2/7〜9に分かれ、各期初日は11時からです。舞台部門とは会場が異なります。参加・変更情報は市の公式案内をご確認ください。",
+      "fee": "観覧無料。申込要否は公式案内をご確認ください。",
+      "fee_type": "free",
+      "official_url": "https://www.city.takasaki.gunma.jp/page/56554.html",
+      "source": "高崎市・高崎市文化協会 令和8年度公式開催案内",
+      "source_url": "https://www.city.takasaki.gunma.jp/page/56554.html",
+      "tags": [
+        "文化",
+        "展覧会",
+        "無料"
+      ],
+      "image": "",
+      "status": "published",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "takasaki-culture-festival-stage-20270207",
+      "title": "高崎市民文化フェスティバル 舞台部門",
+      "start": "2027-02-07",
+      "end": "2027-02-07",
+      "time": "10:00開演（9:30開場）",
+      "venue": "高崎市文化会館（高崎市末広町23-1）",
+      "venues": [
+        "高崎市文化会館"
+      ],
+      "category": "音楽・舞台",
+      "summary": "合唱・吹奏楽・邦楽・舞踊など、市内文化団体の多彩な舞台を楽しめる催し。展示部門の高崎シティギャラリーとは別会場です。入場や当日の変更は市の公式案内をご確認ください。",
+      "fee": "観覧無料。申込要否は公式案内をご確認ください。",
+      "fee_type": "free",
+      "official_url": "https://www.city.takasaki.gunma.jp/page/56554.html",
+      "source": "高崎市・高崎市文化協会 令和8年度公式開催案内",
+      "source_url": "https://www.city.takasaki.gunma.jp/page/56554.html",
+      "tags": [
+        "文化",
+        "舞台",
+        "無料"
+      ],
+      "image": "",
+      "status": "published",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "haruna-ume-marathon-20270314",
+      "title": "TAKASAKI CITY 第36回はるな梅マラソン",
+      "start": "2027-03-14",
+      "end": "2027-03-14",
+      "time": "受付8:00から、開会式9:25、種目別発走9:45〜11:50",
+      "venue": "榛名文化会館エコール前広場発着（高崎市上里見町1072-1）",
+      "venues": [
+        "榛名文化会館"
+      ],
+      "category": "スポーツ",
+      "summary": "榛名の道を走るハーフ・11km・5kmなどの大会。競技参加はRUNNETから1/15 23:59までに申込が必要で、定員到達で終了します。雨天決行ですが天候・コース状態等による変更や中止があります。参加資格・種目別の時刻は公式でご確認ください。",
+      "fee": "競技参加料：一般3,500円、小中学生2,000円、ファミリーペア5,500円。観覧料を示すものではありません。",
+      "fee_type": "paid",
+      "official_url": "https://www.city.takasaki.gunma.jp/page/76334.html",
+      "source": "高崎市榛名支所・第36回大会実行委員会 公式開催案内",
+      "source_url": "https://www.city.takasaki.gunma.jp/page/76334.html",
+      "tags": [
+        "榛名",
+        "マラソン",
+        "要申込",
+        "参加有料"
+      ],
+      "image": "",
+      "status": "published",
+      "checked": "2026-12-15"
+    },
+    {
+      "id": "theatre-bunraku-20270314",
+      "title": "人形浄瑠璃 文楽",
+      "start": "2027-03-14",
+      "end": "2027-03-14",
+      "time": "昼14:00／夜18:00開演（各30分前開場）",
+      "venue": "高崎芸術劇場 スタジオシアター",
+      "venues": [
+        "高崎芸術劇場"
+      ],
+      "category": "伝統芸能",
+      "summary": "昼夜で異なる演目を上演する文楽公演。12/15確認時点では昼の部と昼夜通し券は予定枚数終了、夜の部は販売中です。残席は変動します。未就学児入場不可。出演・演目の変更は公式案内をご確認ください。",
+      "fee": "各部全席指定S席6,000円、A席4,500円、B席3,000円。B席U-25は1,500円（年齢証明が必要）。",
+      "fee_type": "paid",
+      "official_url": "https://www.takasaki-foundation.or.jp/theatre/concert_detail.php?key=2308",
+      "source": "高崎芸術劇場 公式公演詳細",
+      "source_url": "https://www.takasaki-foundation.or.jp/theatre/concert_detail.php?key=2308",
+      "tags": [
+        "文楽",
+        "伝統芸能",
+        "未就学児不可"
+      ],
+      "image": "",
+      "status": "published",
+      "checked": "2026-12-15"
     }
   ]
 }
